@@ -523,9 +523,9 @@
   },
   "documents": {
     "data": {
-      "_id": "67470529805235502a7d0728",
+      "_id": "674703dd317b2851b10b28cd",
       "en": {
-        "documentsRequired_md": "&amp;gt; **For DBT Registration Process:**\n\n\n   1. Aadhaar Details (Should be linked with mobile number).\n   1. Passport Size Photo.\n   1. Farmer details.\n   1. Land information.\n   1. Bank account.\n\n&amp;gt; **For the Online Application of the Scheme:**\n\n\n   1. Passport Size Photo.\n   1. Land-ownership/ revenue receipt (If applicable).\n\n&amp;gt; **Note:** \n\n\n  - If the applicant&amp;amp;#39;s name is not clear in the land-ownership/ revenue receipt, it will be mandatory to attach the genealogy along with the land-ownership/ revenue receipt.\n  - For the distribution of coconut saplings at subsidized rates, an agreement /or receipt of the land where it will be planted will be mandatory.\n\n&amp;lt;br&amp;gt;\n\n",
+        "documentsRequired_md": "&amp;gt; **For DBT Registration Process:**\n\n\n\n      1. Aadhaar Details (Should be linked with mobile number).\n      1. Passport Size Photo.\n      1. Farmer details.\n      1. Land information.\n      1. Bank account.\n\n\n&amp;gt; **For the Online Application of the Scheme:**\n\n\n\n      1. Passport Size Photo.\n      1. Land-ownership/ revenue receipt (If applicable).\n\n\n&amp;gt; **Note:** \n\n\n  - If the applicant&amp;amp;#39;s name is not clear in the land-ownership/ revenue receipt, it will be mandatory to attach the genealogy along with the land-ownership/ revenue receipt.\n  - For the distribution of coconut saplings at subsidized rates, an agreement /or receipt of the land where it will be planted will be mandatory.\n\n&amp;lt;br&amp;gt;\n\n",
         "documents_required": [
           {
             "children": [
@@ -546,42 +546,57 @@
                       {
                         "children": [
                           {
-                            "text": "Aadhaar Details (Should be linked with mobile number)."
+                            "children": [
+                              {
+                                "children": [
+                                  {
+                                    "children": [
+                                      {
+                                        "text": "Aadhaar Details (Should be linked with mobile number)."
+                                      }
+                                    ],
+                                    "type": "list_item"
+                                  },
+                                  {
+                                    "children": [
+                                      {
+                                        "text": "Passport Size Photo."
+                                      }
+                                    ],
+                                    "type": "list_item"
+                                  },
+                                  {
+                                    "children": [
+                                      {
+                                        "text": "Farmer details."
+                                      }
+                                    ],
+                                    "type": "list_item"
+                                  },
+                                  {
+                                    "children": [
+                                      {
+                                        "text": "Land information."
+                                      }
+                                    ],
+                                    "type": "list_item"
+                                  },
+                                  {
+                                    "children": [
+                                      {
+                                        "text": "Bank account."
+                                      }
+                                    ],
+                                    "type": "list_item"
+                                  }
+                                ],
+                                "type": "ol_list"
+                              }
+                            ],
+                            "type": "align_justify"
                           }
                         ],
-                        "type": "list_item"
-                      },
-                      {
-                        "children": [
-                          {
-                            "text": "Passport Size Photo."
-                          }
-                        ],
-                        "type": "list_item"
-                      },
-                      {
-                        "children": [
-                          {
-                            "text": "Farmer details."
-                          }
-                        ],
-                        "type": "list_item"
-                      },
-                      {
-                        "children": [
-                          {
-                            "text": "Land information."
-                          }
-                        ],
-                        "type": "list_item"
-                      },
-                      {
-                        "children": [
-                          {
-                            "text": "Bank account."
-                          }
-                        ],
-                        "type": "list_item"
+                        "type": "align_justify"
                       }
                     ],
                     "type": "ol_list"
@@ -601,18 +616,33 @@
                       {
                         "children": [
                           {
-                            "text": "Passport Size Photo."
+                            "children": [
+                              {
+                                "children": [
+                                  {
+                                    "children": [
+                                      {
+                                        "text": "Passport Size Photo."
+                                      }
+                                    ],
+                                    "type": "list_item"
+                                  },
+                                  {
+                                    "children": [
+                                      {
+                                        "text": "Land-ownership/ revenue receipt (If applicable)."
+                                      }
+                                    ],
+                                    "type": "list_item"
+                                  }
+                                ],
+                                "type": "ol_list"
+                              }
+                            ],
+                            "type": "align_justify"
                           }
                         ],
-                        "type": "list_item"
-                      },
-                      {
-                        "children": [
-                          {
-                            "text": "Land-ownership/ revenue receipt (If applicable)."
-                          }
-                        ],
-                        "type": "list_item"
+                        "type": "align_justify"
                       }
                     ],
                     "type": "ol_list"
@@ -673,6 +703,6 @@
     "status": "Success",
     "statusCode": 200
   },
-  "fetched_at": "2026-12-10T06:10:39.064986+00:00",
+  "fetched_at": "2026-12-11T08:03:17.610962+00:00",
   "scheme_id": "6747035a805235502a7d04f4"
 }

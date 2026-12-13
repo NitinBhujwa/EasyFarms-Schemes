@@ -1,36 +1,29 @@
 {
   "app_version": "3.0.0-actions",
-  "duration_seconds": 1264.702,
-  "failed_schemes": [
-    {
-      "error": "Expecting value: line 1 column 1 (char 0)",
-      "scheme_id": "ZKG8F5gBXu-iUKXqUnY1",
-      "slug": "speoepsgugmmapuy",
-      "stage": "detail"
-    }
-  ],
-  "failure_count": 1,
-  "finished_at": "2026-12-12T08:13:05.230252+00:00",
-  "run_id": "2f45ce33-6438-4f75-bfbf-8389d05ddfcd",
+  "duration_seconds": 1095.342,
+  "failed_schemes": [],
+  "failure_count": 0,
+  "finished_at": "2026-12-13T06:24:03.234863+00:00",
+  "run_id": "2dbe62a3-9056-4733-8e90-c8e1e3cd6f7d",
   "scheme_category": "Agriculture,Rural & Environment",
-  "started_at": "2026-12-12T07:52:00.528170+00:00",
+  "started_at": "2026-12-13T06:05:47.893176+00:00",
   "stats": {
     "added": 0,
-    "deactivated": 860,
+    "deactivated": 861,
     "detail_attempted": 861,
-    "detail_failed": 1,
-    "detail_success": 860,
-    "documents_attempted": 860,
+    "detail_failed": 0,
+    "detail_success": 861,
+    "documents_attempted": 861,
     "documents_failed": 0,
-    "documents_success": 860,
+    "documents_success": 861,
     "items_received": 862,
-    "reactivated": 860,
+    "reactivated": 861,
     "search_pages": 9,
-    "total_failures": 1,
+    "total_failures": 0,
     "unchanged": 0,
     "unique_schemes_found": 861,
     "updated": 0,
     "validation_failures": 0
   },
-  "status": "completed_with_errors"
+  "status": "completed"
 }

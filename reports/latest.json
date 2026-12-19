@@ -1,12 +1,12 @@
 {
   "app_version": "3.0.0-actions",
-  "duration_seconds": 1006.292,
+  "duration_seconds": 1074.326,
   "failed_schemes": [],
   "failure_count": 0,
-  "finished_at": "2026-12-17T20:16:30.132348+00:00",
-  "run_id": "8fd5db3d-ce61-4957-9ef4-63ecfb03706c",
+  "finished_at": "2026-12-19T19:37:27.143362+00:00",
+  "run_id": "66e843f5-399c-4b91-81cf-a4a784aa0b9c",
   "scheme_category": "Agriculture,Rural & Environment",
-  "started_at": "2026-12-17T19:59:43.839994+00:00",
+  "started_at": "2026-12-19T19:19:32.817060+00:00",
   "stats": {
     "added": 0,
     "deactivated": 861,

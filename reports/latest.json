@@ -1,12 +1,19 @@
 {
   "app_version": "3.0.0-actions",
-  "duration_seconds": 1074.326,
-  "failed_schemes": [],
-  "failure_count": 0,
-  "finished_at": "2026-12-19T19:37:27.143362+00:00",
-  "run_id": "66e843f5-399c-4b91-81cf-a4a784aa0b9c",
+  "duration_seconds": 1035.68,
+  "failed_schemes": [
+    {
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "scheme_id": "6918568fc9ea204dcd2f2a22",
+      "slug": "ucuk",
+      "stage": "documents"
+    }
+  ],
+  "failure_count": 1,
+  "finished_at": "2026-12-20T19:53:15.990561+00:00",
+  "run_id": "b7f94973-21b5-4e7e-a78d-c4d030c2f8fe",
   "scheme_category": "Agriculture,Rural & Environment",
-  "started_at": "2026-12-19T19:19:32.817060+00:00",
+  "started_at": "2026-12-20T19:36:00.310441+00:00",
   "stats": {
     "added": 0,
     "deactivated": 861,
@@ -14,16 +21,16 @@
     "detail_failed": 0,
     "detail_success": 861,
     "documents_attempted": 861,
-    "documents_failed": 0,
-    "documents_success": 861,
+    "documents_failed": 1,
+    "documents_success": 860,
     "items_received": 862,
-    "reactivated": 861,
+    "reactivated": 860,
     "search_pages": 9,
-    "total_failures": 0,
+    "total_failures": 1,
     "unchanged": 0,
     "unique_schemes_found": 861,
-    "updated": 0,
+    "updated": 1,
     "validation_failures": 0
   },
-  "status": "completed"
+  "status": "completed_with_errors"
 }

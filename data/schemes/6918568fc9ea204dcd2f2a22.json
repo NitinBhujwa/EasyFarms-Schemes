@@ -61,15 +61,15 @@
       "value": "628ce6ead6d1a3bde4685252"
     }
   ],
-  "content_hash": "4b500c67497d81315cd2f4ba67c51c65a44a4dd138ed67274e7bb755fc34dd6c",
+  "content_hash": "99871f235425f78d1fc560173a17f7746577dcef1945b96679322f7cdffb4416",
   "dbt_scheme": false,
-  "deactivated_at": "2026-12-19T19:37:26.521953+00:00",
+  "deactivated_at": "2026-12-20T19:53:15.046342+00:00",
   "detailed_description": "The “Udhyan Card” is implemented by the Department of Horticulture, Government of Uttarakhand. It aims to create a unified identification system for farmers engaged in horticulture activities, enabling them to access all horticulture-related schemes and benefits provided by the Government of Uttarakhand.\n<br>\n\n",
   "eligibility": "\n1. The applicant must be a resident of Uttarakhand.\n1. The applicant must be a farmer who wishes to undertake horticulture activities.\n1. The applicant must have their own or leased land.\n\n<br>\n\n",
   "exclusions": "<br>\n\n",
   "first_seen_at": "2026-08-26T13:55:13.175971+00:00",
   "implementing_agency": null,
-  "last_synced_at": "2026-08-26T13:55:13.175971+00:00",
+  "last_synced_at": "2026-12-20T19:37:59.803139+00:00",
   "level": {
     "label": "State/ UT",
     "value": "state"
@@ -84,66 +84,7 @@
       "url": "https://uk.gov.in/department92/library_file/file-04-12-2023-06-02-23.pdf"
     }
   ],
-  "required_documents": {
-    "data": {
-      "_id": "6918571bc9ea204dcd2f2bc7",
-      "en": {
-        "documentsRequired_md": "\n1. Aadhaar Card\n1. Ration Card\n1. Land Documents\n1. Other supporting documents as required\n\n<br>\n\n",
-        "documents_required": [
-          {
-            "children": [
-              {
-                "children": [
-                  {
-                    "text": "Aadhaar Card"
-                  }
-                ],
-                "type": "list_item"
-              },
-              {
-                "children": [
-                  {
-                    "text": "Ration Card"
-                  }
-                ],
-                "type": "list_item"
-              },
-              {
-                "children": [
-                  {
-                    "text": "Land Documents"
-                  }
-                ],
-                "type": "list_item"
-              },
-              {
-                "children": [
-                  {
-                    "text": "Other supporting documents as required"
-                  }
-                ],
-                "type": "list_item"
-              }
-            ],
-            "type": "ol_list"
-          },
-          {
-            "children": [
-              {
-                "text": ""
-              }
-            ],
-            "type": "paragraph"
-          }
-        ]
-      },
-      "schemeId": "6918568fc9ea204dcd2f2a22"
-    },
-    "error": "{}",
-    "errorDescription": "",
-    "status": "Success",
-    "statusCode": 200
-  },
+  "required_documents": null,
   "schema_version": "1.0",
   "scheme_close_date": null,
   "scheme_for": "Individual",
